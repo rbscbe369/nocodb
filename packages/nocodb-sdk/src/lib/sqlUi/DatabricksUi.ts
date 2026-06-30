@@ -890,6 +890,10 @@ export class DatabricksUi implements SqlUi {
       'ARRAYUNIQUE',
       'ARRAYSLICE',
       'ARRAYCOMPACT',
+      // Checksum functions are only mapped for PostgreSQL and MySQL.
+      'MD5',
+      'SHA256',
+      'SHA512',
     ];
   }
 
